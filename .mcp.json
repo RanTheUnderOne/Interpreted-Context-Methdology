@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "type": "http",
+      "url": "https://prod-supabase.nadlanai.org/mcp?read_only=true"
+    }
+  }
+}

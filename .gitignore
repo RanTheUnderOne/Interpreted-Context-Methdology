@@ -27,5 +27,9 @@ desktop.ini
 .env
 .env.local
 
+# Secret/key files (never commit)
+*.local
+**/key.local
+
 # Cloned reference repos (local only)
 *-ref/
